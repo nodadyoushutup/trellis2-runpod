@@ -1,0 +1,6 @@
+# old boot-time installer, replaced by the image
+trellis2-setup.sh
+*.glb
+*.png
+*.jpg
+.env
